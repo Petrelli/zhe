@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Currently, I am an Associate Professor with the School of Communications and Information Engineering, Nanjing University of Posts and Telecommunications (NJUPT), Nanjing, China. Before I joined NJUPT, I was a Research Engineer at Huawei Ottawa R&D Center, Ottawa, Canada. My research interests include Multimedia Networking, AI for Networking, Networking for AI, and Metaverse.
+Currently, I am an Associate Professor and Ph.D. supervisor with the School of Communications and Information Engineering, Nanjing University of Posts and Telecommunications (NJUPT), Nanjing, China. Before I joined NJUPT, I was a Research Engineer at Huawei Ottawa R&D Center, Ottawa, Canada. My research interests include Multimedia Networking, AI for Networking, Networking for AI, and Metaverse.
 
 ## What's New
 ---
@@ -18,6 +18,7 @@ Currently, I am an Associate Professor with the School of Communications and Inf
 
 ## For Prospective Students
 ---
+I am always looking for self-motivated Ph.D. and master’s students to join my research group.
 
 If you believe life is the sum of experiences, and there's no need to rush into a job just to earn money, allowing time for meaningful pursuits to enrich your life, then we likely share the same philosophy. It is always a pleasure to work with people who share the same philosophy. Additionally, if you are self-motivated and possess strong skills in mathematics, English, or programming (having two skills would be even better), we sincerely welcome you to join us. I can accept a maximum of 4 master’s students. 
 
