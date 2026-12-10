@@ -20,7 +20,7 @@ Currently, I am an Associate Professor and Ph.D. supervisor with the School of C
 ---
 I am always looking for self-motivated Ph.D. and master’s students to join my research group.
 
-If you believe life is the sum of experiences, and there's no need to rush into a job just to earn money, allowing time for meaningful pursuits to enrich your life, then we likely share the same philosophy. It is always a pleasure to work with people who share the same philosophy. Additionally, if you are self-motivated and possess strong skills in mathematics, English, or programming (having two skills would be even better), we sincerely welcome you to join us. I recruit both Ph.D. and master’s students, with up to four places available for master’s students.
+I enjoy working with students who are curious, self-motivated, and willing to invest time in learning and research. I value patience and consistent effort, and I believe good results are more likely to follow when you focus on doing the work well. A narrow focus on immediate rewards, however, can make shortcuts tempting and ultimately slow your progress. If you share this outlook and have strong skills in mathematics, English, or programming (two of these would be even better), you are welcome to join us. I recruit both Ph.D. and master’s students, with up to four places available for master’s students.
 
 If you are interested in what I am doing, please send <a href="mailto:zhezhang@njupt.edu.cn">me</a> your CV and transcripts. For NJUPT students, I strongly encourage them to do their 4th year project with me.
 
