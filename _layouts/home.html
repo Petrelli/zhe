@@ -1,0 +1,54 @@
+---
+layout: default
+---
+{% include base_path %}
+{% assign author = site.author %}
+
+<main id="main" class="home">
+  <header class="profile">
+    <div class="profile-inner">
+      <div class="profile-intro">
+        <h1>{{ author.name }}</h1>
+        <p class="profile-role">{{ page.role | escape }}</p>
+        <p class="profile-affiliation">{{ page.affiliation | escape }}</p>
+        <p class="profile-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ author.location }}</p>
+      </div>
+      <div class="portrait">
+        <img src="{{ base_path }}/images/{{ author.avatar }}" alt="{{ author.name }}">
+      </div>
+      <div class="profile-links">
+        <a href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+        <a href="{{ author.googlescholar | escape }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>
+        <a href="{{ author.researchgate }}"><i class="fab fa-researchgate" aria-hidden="true"></i> ResearchGate</a>
+        <a href="https://github.com/{{ author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="home-content">
+    <section class="overview">
+      <h2>About Me</h2>
+      <p>{{ page.biography | escape }}</p>
+      <h2>Research Interests</h2>
+      <ul class="interests">
+        {% for interest in page.interests %}
+          <li><i class="fas fa-{{ interest.icon }}" aria-hidden="true"></i> {{ interest.name | escape }}</li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    <section class="news">
+      <h2 id="whats-new">What’s New</h2>
+      <ul>
+        {% for paper in page.news %}
+          <li>{{ paper.title | escape }}<span>Accepted by <strong>{{ paper.journal | escape }}</strong></span></li>
+        {% endfor %}
+      </ul>
+      <a href="{{ base_path }}/publications/">Selected publications <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </section>
+
+    <section class="prospective">
+      {{ content }}
+    </section>
+  </div>
+</main>
