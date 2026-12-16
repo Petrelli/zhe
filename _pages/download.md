@@ -27,6 +27,8 @@ Slides of Computer Networks
 * [Chapter-5-2](../download/第五章-VPN+IPv6.pdf)
 * [Chapter-6](../download/第6章-传输层.pdf)
 * [Chapter-7](../download/第7章-应用层.pdf)
+* <a href="{{ site.baseurl }}/download/computer-networks-review-2026.pptx" download>2026 Final Exam Review (PPTX)</a>
+* <a href="{{ site.baseurl }}/download/computer-networks-review-2026-explained.pptx" download>2026 Final Exam Review with Explanations (PPTX)</a>
 <!-- * [Exam](../download/网络技术与应用2024秋-复习提纲解析版.pdf) -->
 
 
