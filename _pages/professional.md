@@ -7,7 +7,11 @@ author_profile: true
 
 Journal Editorships：
 ======
-Associate Editor, ACM Transactions on Multimedia Computing, Communications, and Applications, 2026 — present
+Associate Editor, ACM Transactions on Multimedia Computing, Communications, and Applications, 2026—present
+
+Conference Chairs:
+======
+Area Chair, ACM Multimedia 2027, Hong Kong SAR, China, 8–12 November 2027
 
 Reviewer for Journal Manuscript Submissions: 
 ======
