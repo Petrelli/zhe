@@ -18,6 +18,8 @@ biography: >-
   and Information Engineering, NJUPT. Before joining NJUPT, I was a Research
   Engineer at Huawei Ottawa R&D Center in Ottawa, Canada.
 news:
+  - title: "Final exam review slides for Computer Networks (Fall 2026) are now available."
+    url: /download/#slides-of-computer-networks
   - title: "DIA: A Deep Reinforcement Learning-Based Interest-Aware ABR Scheme for Cloud Gaming"
     journal: IEEE Transactions on Mobile Computing
   - title: "A Risk-Aware Adaptive Visual Sensing Approach for Energy-Efficient Sentry System in Electric Vehicles"

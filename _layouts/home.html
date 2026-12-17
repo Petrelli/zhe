@@ -40,8 +40,12 @@ layout: default
     <section class="news">
       <h2 id="whats-new">What’s New</h2>
       <ul>
-        {% for paper in page.news %}
-          <li>{{ paper.title | escape }}<span>Accepted by <strong>{{ paper.journal | escape }}</strong></span></li>
+        {% for item in page.news %}
+          {% if item.url %}
+            <li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a></li>
+          {% else %}
+            <li>{{ item.title | escape }}<span>Accepted by <strong>{{ item.journal | escape }}</strong></span></li>
+          {% endif %}
         {% endfor %}
       </ul>
       <a href="{{ base_path }}/publications/">Selected publications <i class="fas fa-arrow-right" aria-hidden="true"></i></a>

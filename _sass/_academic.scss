@@ -224,7 +224,7 @@ body {
   }
   span { display: block; margin-top: 4px; font-size: 14px; color: #636076; font-weight: 400; }
   strong { font-weight: 500; color: $violet; }
-  a { margin-left: 30px; font-size: 15px; font-weight: 600; text-decoration: none; }
+  > a { margin-left: 30px; font-size: 15px; font-weight: 600; text-decoration: none; }
   a:hover { text-decoration: underline; }
   i { margin-left: 5px; font-size: 12px; }
 }
