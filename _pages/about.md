@@ -35,7 +35,7 @@ I am always looking for self-motivated Ph.D. and master’s students to join my 
 
 I enjoy working with students who are curious, self-motivated, and willing to invest time in learning and research. I value patience and consistent effort, and I believe good results are more likely to follow when you focus on doing the work well. A narrow focus on immediate rewards, however, can make shortcuts tempting and ultimately slow your progress.
 
-If you share philosophy of life, are willing to learn, and can think independently and work through difficult problems, you are welcome to join us. A solid foundation in mathematics and programming is helpful, but I value initiative, sound judgment, and persistence more than the skills you already have.
+If you share the same philosophy of life, you are welcome to join us. A solid foundation in mathematics and programming is certainly helpful. However, I care more about your willingness to learn, your ability to think independently, and your persistence when faced with difficult problems.
 
 I recruit both Ph.D. and master’s students, with up to four places available for master’s students.
 
