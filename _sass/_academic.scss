@@ -104,17 +104,22 @@ body {
     background: url("../../images/network.svg") center / contain no-repeat;
     pointer-events: none;
   }
+}
+
+.portrait-frame {
+  position: relative;
+  aspect-ratio: 1;
+  overflow: hidden;
+  // Match the studio backdrop on both sides of the vertical photo.
+  background: linear-gradient(#3b3c41, #47484d 50%, #595a5f);
+  border: 6px solid white;
+  border-radius: 50%;
+  box-shadow: 0 8px 32px rgba(46, 26, 88, .14);
 
   img {
     display: block;
-    position: relative;
-    width: 100%;
-    aspect-ratio: 1;
-    object-fit: cover;
-    object-position: 50% 8%;
-    border: 6px solid white;
-    border-radius: 50%;
-    box-shadow: 0 8px 32px rgba(46, 26, 88, .14);
+    width: 81%;
+    margin: 0 auto;
   }
 }
 
@@ -343,7 +348,7 @@ body {
   .profile-inner { display: flex; flex-direction: column; align-items: center; }
   .portrait { order: -1; width: 150px; }
   .portrait:before { mask-image: none; }
-  .portrait img { border-width: 4px; }
+  .portrait-frame { border-width: 4px; }
   .advice { padding: 20px; }
   .profile-intro {
     align-self: center;

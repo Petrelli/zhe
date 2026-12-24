@@ -14,7 +14,9 @@ layout: default
         <p class="profile-location"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> {{ author.location }}</p>
       </div>
       <div class="portrait">
-        <img src="{{ base_path }}/images/{{ author.avatar }}" alt="{{ author.name }}">
+        <div class="portrait-frame">
+          <img src="{{ base_path }}/images/{{ author.avatar }}" alt="{{ author.name }}">
+        </div>
       </div>
       <div class="profile-links">
         <a href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
