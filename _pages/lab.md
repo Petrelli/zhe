@@ -19,6 +19,9 @@ The **AIMNet Lab** conducts cutting-edge research in **Multimedia Networking**, 
 - **Haowei Tang**, Master student (2024)  
 - **Tingrui Zhang**, Master student (2025)  
 - **Xuan Zhang**, Master student (2025)  
+- **Xiongxing Yao**, Master student (2026)  
+- **Yuancheng Su**, Master student (2026)  
+- **Shengyu Zhuang**, Master student (2026)  
 - **Chengcheng Meng**, Undergraduate student (2024)  
 
 ---
